@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="./assets/logo.svg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMMFLOW</title>
+    <link rel="stylesheet" href="./main.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <input type="checkbox" id="menu-toggle" class="hidden peer" />
+    <nav
+      class="hidden sm:flex justify-between items-center px-6 py-4 bg-white shadow-md"
+    >
+      <div class="flex items-center p-5 space-x-14">
+        <img src="./assets/logo.svg" alt="logo" class="h-6" />
+        <ul class="flex space-x-6 text-gray-700 font-medium">
+          <li><a href="#" class="hover:text-blue-500">Услуги</a></li>
+          <li><a href="#" class="hover:text-blue-500">Преимущества</a></li>
+          <li><a href="#" class="hover:text-blue-500">Отзывы</a></li>
+        </ul>
+      </div>
+      <div class="flex items-center gap-10">
+        <a href="#">Войти</a>
+        <button
+          class="rounded-md w-40 h-12 bg-[#1D4ED8] font-medium text-base text-white"
+        >
+          Быстрый заказ
+        </button>
+      </div>
+    </nav>
+    <nav
+      class="flex justify-between items-center p-4 bg-white shadow sm:hidden"
+    >
+      <img src="./assets/logo.svg" alt="logo" class="h-6" />
+      <label for="menu-toggle" class="cursor-pointer">
+        <img src="./assets/sidebar.svg" alt="menu" class="w-6 h-6" />
+      </label>
+    </nav>
+    <label
+      for="menu-toggle"
+      class="fixed inset-0 bg-black bg-opacity-30 hidden peer-checked:block z-40 sm:hidden"
+    ></label>
+    <div
+      class="fixed top-0 left-0 h-full w-64 bg-white shadow-lg -translate-x-full peer-checked:translate-x-0 transition-transform duration-300 z-50 sm:hidden"
+    >
+      <div class="flex justify-between items-center p-4 border-b">
+        <h2 class="text-lg font-bold">Меню</h2>
+        <label for="menu-toggle" class="text-gray-600 text-xl cursor-pointer"
+          >&times;</label
+        >
+      </div>
+      <ul class="p-4 space-y-4">
+        <li>
+          <a href="#" class="block text-gray-700 hover:text-blue-500">Услуги</a>
+        </li>
+        <li>
+          <a href="#" class="block text-gray-700 hover:text-blue-500"
+            >Преимущества</a
+          >
+        </li>
+        <li>
+          <a href="#" class="block text-gray-700 hover:text-blue-500">Отзывы</a>
+        </li>
+      </ul>
+    </div>
+
+    <main class="p-4 sm:flex sm:justify-between sm:items-center sm:px-[140px]">
+      <div>
+        <h1
+          class="font-semibold mb-14 text-3xl text-center text-black sm:max-w-[630px] sm:text-4xl"
+        >
+          Продвижение во всех соцсетях за пару кликов
+        </h1>
+        <p
+          class="my-5 font-normal text-base text-center text-black sm:max-w-[685px]"
+        >
+          Получайте подписчиков, лайки, репосты, просмотры, прослушивания и
+          любую другую активность на свои профили в социальных сетях
+        </p>
+        <div class="flex justify-center">
+          <button
+            class="bg-[#1D4ED8] rounded-md w-56 h-12 font-medium text-base text-white hidden sm:block"
+          >
+            Начать продвижение
+          </button>
+        </div>
+      </div>
+      <img src="./assets/maindesktop.png" alt="" class="hidden sm:block" />
+      <img
+        src="./assets/mainphone.png"
+        alt=""
+        class="mb-6 block mx-auto sm:hidden"
+      />
+      <div class="flex justify-center">
+        <button
+          class="bg-[#1D4ED8] rounded-md mb-14 w-56 h-12 font-medium text-base text-white sm:hidden"
+        >
+          Начать продвижение
+        </button>
+      </div>
+    </main>
+
+    <section class="px-4 pb-7 bg-[#0058FF] sm:px-[140px]">
+      <h3 class="font-semibold py-7 text-xl text-center text-white sm:text-4xl">
+        Быстрый заказ
+      </h3>
+      <div class="flex justify-between bg-[#FFFFFF] p-2 rounded-md sm:mb-6">
+        <div class="flex gap-2 items-center">
+          <img src="./assets/insta.svg" alt="" />
+          <h3>Instagram</h3>
+        </div>
+        <div class="flex gap-2 items-center">
+          <img src="./assets/vk.svg" alt="" />
+          <h3>VK</h3>
+        </div>
+        <div class="flex gap-2 items-center">
+          <img src="./assets/telegram.svg" alt="" />
+          <h3>Telegram</h3>
+        </div>
+        <div class="hidden sm:gap-2 sm:flex sm:items-center sm:block">
+          <img src="./assets/youtube.svg" alt="" />
+          <h3>YouTube</h3>
+        </div>
+        <div class="hidden sm:gap-2 sm:flex sm:items-center sm:block">
+          <img src="./assets/facebook.svg" alt="" />
+          <h3>Facebook</h3>
+        </div>
+        <div class="hidden sm:gap-2 sm:flex sm:items-center sm:block">
+          <img src="./assets/twitter.svg" alt="" />
+          <h3>Twitter</h3>
+        </div>
+        <div class="hidden sm:gap-2 sm:flex sm:items-center flex sm:block">
+          <img src="./assets/twitvh.svg" alt="" />
+          <h3>Twitch</h3>
+        </div>
+        <div class="hidden sm:gap-2 sm:flex sm:items-center sm:block">
+          <img src="./assets/rubik.svg" alt="" />
+          <h3>Rubik</h3>
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-2 sm:grid-cols-5">
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/podp.png" />
+          <h3 class="font-medium text-sm text-black">Подписчики</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/like.png" />
+          <h3 class="font-medium text-sm text-black">Лайки</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/prosmotr.png" />
+          <h3 class="font-medium text-sm text-black">Просмотры</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/comment.png" />
+          <h3 class="font-medium text-sm text-black">Комментарии</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/prosmotr.png" />
+          <h3 class="font-medium text-sm text-black">Просмотры</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/female.png" />
+          <h3 class="font-medium text-sm text-black">Зрители в прямой эфир</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/stat.png" />
+          <h3 class="font-medium text-sm text-black">Статистика</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/igtv.png" />
+          <h3 class="font-medium text-sm text-black">IGTV</h3>
+        </div>
+        <div
+          class="w-[110px] h-[100px] flex flex-col items-center justify-center rounded-md bg-[#FFFFFF] sm:w-[220px] sm:h-[170px]"
+        >
+          <img src="./assets/reels.png" />
+          <h3 class="font-medium text-sm text-black">Reels</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-4">
+      <h3 class="py-8 font-semibold text-xl text-center text-black sm:text-4xl">
+        Отзывы клиентов
+      </h3>
+      <div class="flex gap-5 sm:gap-8 overflow-x-auto h-[320px] pb-10">
+        <div class="p-8 bg-[#F8F8F9] rounded-md snap-center">
+          <div class="mb-7 flex gap-1 items-center">
+            <img src="./assets/avatar.svg" />
+            <div>
+              <h4>Anna</h4>
+              <img src="./assets/5stars.png" />
+            </div>
+          </div>
+          <p class="w-[228px] text-gray-700">
+            Я не ожидала, что продвижение в Instagram может быть таким простым.
+            Заказала подписчиков через SMMFLOW и очень довольна результатом.
+          </p>
+        </div>
+
+        <div class="pb-6 p-8 bg-[#F8F8F9] rounded-md snap-center">
+          <div class="mb-7 flex gap-1 items-center">
+            <img src="./assets/avatar.svg" />
+            <div>
+              <h4>Anna</h4>
+              <img src="./assets/5stars.png" />
+            </div>
+          </div>
+          <p class="w-[228px] text-gray-700">
+            Я не ожидала, что продвижение в Instagram может быть таким простым.
+            Заказала подписчиков через SMMFLOW и очень довольна результатом.
+          </p>
+        </div>
+
+        <div class="pb-6 p-8 bg-[#F8F8F9] rounded-md snap-center">
+          <div class="mb-7 flex gap-1 items-center">
+            <img src="./assets/avatar.svg" />
+            <div>
+              <h4>Anna</h4>
+              <img src="./assets/5stars.png" />
+            </div>
+          </div>
+          <p class="w-[228px] text-gray-700">
+            Я не ожидала, что продвижение в Instagram может быть таким простым.
+            Заказала подписчиков через SMMFLOW и очень довольна результатом.
+          </p>
+        </div>
+
+        <div class="pb-6 p-8 bg-[#F8F8F9] rounded-md snap-center">
+          <div class="mb-7 flex gap-1 items-center">
+            <img src="./assets/avatar.svg" />
+            <div>
+              <h4>Anna</h4>
+              <img src="./assets/5stars.png" />
+            </div>
+          </div>
+          <p class="w-[228px] text-gray-700">
+            Я не ожидала, что продвижение в Instagram может быть таким простым.
+            Заказала подписчиков через SMMFLOW и очень довольна результатом.
+          </p>
+        </div>
+
+        <div class="pb-6 p-8 bg-[#F8F8F9] rounded-md snap-center">
+          <div class="mb-7 flex gap-1 items-center">
+            <img src="./assets/avatar.svg" />
+            <div>
+              <h4>Anna</h4>
+              <img src="./assets/5stars.png" />
+            </div>
+          </div>
+          <p class="w-[228px] text-gray-700">
+            Я не ожидала, что продвижение в Instagram может быть таким простым.
+            Заказала подписчиков через SMMFLOW и очень довольна результатом.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="bg-[#0058FF] my-10 py-10 px-4 sm:px-10 sm:mx-[140px] mx-4 rounded-md flex flex-col sm:flex-row items-center justify-between gap-6"
+    >
+      <div class="text-center sm:text-left">
+        <h3 class="py-4 font-semibold text-xl sm:text-3xl text-white">
+          Скидки до 50% в нашем телеграм-канале
+        </h3>
+        <p class="font-normal text-base sm:text-lg text-white">
+          Раздаем промокоды в Telegram каждую неделю
+        </p>
+        <button
+          class="mt-6 font-medium rounded-md text-base text-white w-full sm:w-48 h-12 bg-[#2C75FF]"
+        >
+          Получить промокод
+        </button>
+      </div>
+      <div class="w-full sm:w-auto">
+        <img
+          src="./assets/off.png"
+          alt="Скидка мобильная"
+          class="sm:hidden w-full"
+        />
+        <img
+          src="./assets/offdesktop.png"
+          alt="Скидка десктоп"
+          class="hidden sm:block w-full sm:w-auto"
+        />
+      </div>
+    </section>
+
+    <section class="px-4 py-12">
+      <h3 class="pb-8 font-semibold text-xl text-center text-black sm:text-4xl">
+        Частые вопросы
+      </h3>
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">
+            Почему цены на ваши услуги ниже, чем у конкурентов?
+          </h4>
+          <img src="./assets/down.svg" />
+        </div>
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">
+            Как вы гарантируете качество услуг?
+          </h4>
+          <img src="./assets/down.svg" />
+        </div>
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">
+            Как я могу узнать о статусе моего заказа?
+          </h4>
+          <img src="./assets/down.svg" />
+        </div>
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">
+            Как быстро выполняется заказ?
+          </h4>
+          <img src="./assets/down.svg" />
+        </div>
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">
+            Какие способы оплаты вы принимаете?
+          </h4>
+          <img src="./assets/down.svg" />
+        </div>
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">Меня не заблокируют?</h4>
+          <img src="./assets/down.svg" />
+        </div>
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">
+            Как я могу связаться с вами?
+          </h4>
+          <img src="./assets/down.svg" />
+        </div>
+        <div
+          class="flex gap-6 rounded-md items-center justify-between p-4 bg-[#F8F8F9]"
+        >
+          <h4 class="font-medium text-base text-black">
+            Что произойдет, если мои подписчики или лайки уйдут?
+          </h4>
+          <img src="./assets/down.svg" />
+        </div>
+      </div>
+    </section>
+
+    <footer class="px-4 sm:flex justify-between items-center">
+      <div>
+        <img src="./assets/logo.svg" alt="" class="my-5" />
+        <p class="max-w-[332px]">
+          SMMFLOW - ведущий сервис на рынке продвижения в социальных сетях. За
+          счет низких цен и высокого качества выполнения услуг сервис является
+          незаменимым для большинства наших клиентов со всего мира.
+        </p>
+        <img src="./assets/visa.png" alt="" class="my-5" />
+      </div>
+      <div class="sm:hidden">
+        <h5>Нужна помощь?</h5>
+        <button class="my-4 bg-[#EBEBEB] px-6 py-4">Онлайн-чат</button>
+        <p>support@smmflow.net</p>
+      </div>
+      <div>
+        <p>Каталог услуг</p>
+        <p class="my-4">Преимущества</p>
+        <p class="mb-7">Отзывы</p>
+      </div>
+      <div>
+        <p>Политика конфиденциальности</p>
+        <p class="my-4">Публичная оферта</p>
+        <p>Пользовательское соглашение</p>
+        <p class="my-4">Контакты</p>
+      </div>
+      <div class="sm:block">
+        <h5>Нужна помощь?</h5>
+        <button class="my-4 bg-[#EBEBEB] px-6 py-4">Онлайн-чат</button><br />
+        <a class="mb-7" href="support@smmflow.net">support@smmflow.net</a>
+      </div>
+    </footer>
+  </body>
+</html>
